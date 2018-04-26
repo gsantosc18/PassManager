@@ -4,7 +4,7 @@
   <session-factory>
     <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
     <property name="hibernate.connection.driver_class">com.mysql.jdbc.Driver</property>
-    <property name="hibernate.connection.url">jdbc:mysql://${DB_HOST}:3306/${DB_NAME}</property>
+    <property name="hibernate.connection.url">jdbc:mysql://${DB_HOST}:3306/${DB_NAME}?charset=utf8</property>
     <property name="hibernate.connection.username">${DB_USER}</property>
     <property name="hibernate.connection.password">${DB_PASSWORD}</property>
     <property name="hibernate.current_session_context_class">thread</property>
